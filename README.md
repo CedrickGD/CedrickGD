@@ -137,7 +137,7 @@
 
 <p align="center">
   <a href="https://music.youtube.com/playlist?list=PLpDkO449oihfIDD5iwS8s70vrtV-gR7M9&si=2RP_dLBrkNLo_CZi" target="_blank">
-    <img src="https://img.shields.io/badge/▶️_My_Playlist-YouTube%20Music-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="YouTube Music">
+    <img src="https://img.shields.io/badge/_My_Playlist-YouTube%20Music-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="YouTube Music">
   </a>
 </p>
 
