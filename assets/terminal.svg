@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img" aria-label="cedrick terminal">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 13.5px; }
+      .bar { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; fill: #6e7681; }
+      .prompt { fill: #8b949e; }
+      .cmd { fill: #c9d1d9; }
+      .key { fill: #6e7681; }
+      .val { fill: #c9d1d9; }
+      .dim { fill: #6e7681; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="217" rx="6" fill="#0d1117" stroke="#21262d"/>
+  <rect x="1" y="1" width="838" height="32" rx="5.5" fill="#161b22"/>
+  <rect x="1" y="24" width="838" height="9" fill="#161b22"/>
+  <line x1="1" y1="33" x2="839" y2="33" stroke="#21262d"/>
+  <text x="16" y="21" class="bar">cedrick@de: ~</text>
+
+  <g class="mono">
+    <text x="20" y="62"><tspan class="prompt">$</tspan> <tspan class="cmd">whoami</tspan></text>
+
+    <text x="20" y="92" class="key">name</text>
+    <text x="108" y="92" class="val">Cedrick <tspan class="dim">(20, Germany)</tspan></text>
+
+    <text x="20" y="116" class="key">work</text>
+    <text x="108" y="116" class="val">Telekom Apprentice</text>
+
+    <text x="20" y="140" class="key">stack</text>
+    <text x="108" y="140" class="val">C++, C#, TypeScript, Kotlin, Rust, Python</text>
+
+    <text x="20" y="164" class="key">discord</text>
+    <text x="108" y="164" class="val">itssomeguy.</text>
+
+    <text x="20" y="194"><tspan class="prompt">$</tspan></text>
+    <rect x="35" y="182" width="8" height="15" fill="#c9d1d9" class="cursor"/>
+  </g>
+</svg>
