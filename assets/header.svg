@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-label="Cedrick">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="320" height="5" rx="2.5"/>
+    </clipPath>
+    <style>
+      .name { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 700; letter-spacing: -0.6px; fill: #f0f6fc; }
+      .meta { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #8b949e; }
+      .num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 20px; font-weight: 700; fill: #f0f6fc; }
+      .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #8b949e; }
+      .langs { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #8b949e; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="147" rx="8" fill="#0d1117" stroke="#21262d"/>
+
+  <!-- Left: Identity -->
+  <text x="28" y="50" class="name">Cedrick</text>
+  <text x="28" y="74" class="meta">Telekom Apprentice  ·  20  ·  Germany</text>
+  <text x="28" y="114" class="langs">C++  ·  C#  ·  TypeScript  ·  Kotlin  ·  Rust  ·  Python</text>
+
+  <!-- Vertical divider -->
+  <line x1="472" y1="24" x2="472" y2="124" stroke="#21262d"/>
+
+  <!-- Right: Live Stats -->
+  <text x="496" y="48" class="num">261</text>
+  <text x="496" y="65" class="lbl">Merged PRs</text>
+
+  <text x="620" y="48" class="num">26</text>
+  <text x="620" y="65" class="lbl">Repos</text>
+
+  <text x="724" y="48" class="num">10</text>
+  <text x="724" y="65" class="lbl">Stars</text>
+
+  <g transform="translate(496, 92)" clip-path="url(#barClip)">
+    <rect x="0" y="0" width="320" height="5" fill="#161b22"/>
+    <rect x="0.0" y="0" width="114.3" height="5" fill="#3178c6"/><rect x="114.3" y="0" width="68.6" height="5" fill="#3572a5"/><rect x="182.9" y="0" width="45.7" height="5" fill="#012456"/><rect x="228.6" y="0" width="45.7" height="5" fill="#a97bff"/><rect x="274.3" y="0" width="45.7" height="5" fill="#178600"/>
+  </g>
+  <text x="496" y="116" class="langs">TypeScript 36%  ·  Python 21%  ·  PowerShell 14%  ·  Kotlin 14%</text>
+</svg>

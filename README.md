@@ -1,48 +1,34 @@
 <div align="center">
 
-<img src="./assets/terminal.svg" alt="cedrick@de terminal" width="100%" />
+<img src="./assets/header.svg" alt="Cedrick" width="100%" />
 
 <br />
 
-<img src="./assets/bento.svg" alt="GitHub Stats" width="100%" />
+<img src="https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=f34b7d" alt="C++" />
+<img src="https://img.shields.io/badge/C%23-161b22?style=flat-square&logo=dotnet&logoColor=512bd4" alt="C#" />
+<img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=a97bff" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=dea584" alt="Rust" />
+<img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776ab" alt="Python" />
 
-</div>
+<br /><br />
 
-<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CedrickGD/CedrickGD/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CedrickGD/CedrickGD/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/CedrickGD/CedrickGD/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
-### Projects
+<br /><br />
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[SitSense](https://github.com/CedrickGD/SitSense)** | Local webcam posture monitor for Windows (on-device MediaPipe) | `TypeScript` |
-| **[Matuta](https://github.com/CedrickGD/Matuta)** | Ad-free Android daily weather & news app | `Kotlin` |
-| **[GammaHotkey](https://github.com/CedrickGD/GammaHotkey)** | Screen gamma tray utility + Logitech G HUB Lua export | `C#` · `Lua` |
-| **[DevSwitch](https://github.com/CedrickGD/DevSwitch)** | One-tap Android developer settings | `Kotlin` |
-| **[Keystead](https://github.com/CedrickGD/Keystead)** | Local CLI account manager | `Rust` |
-| **[Convert-X](https://github.com/CedrickGD/Convert-X)** | Local file converter | `TypeScript` |
+<a href="https://discord.com">
+  <img src="https://img.shields.io/badge/Discord-itssomeguy.-161b22?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord" />
+</a>
+&nbsp;
+<a href="https://music.youtube.com/playlist?list=PLpDkO449oihfIDD5iwS8s70vrtV-gR7M9&si=2RP_dLBrkNLo_CZi">
+  <img src="https://img.shields.io/badge/YouTube%20Music-Playlist-161b22?style=flat-square&logo=youtubemusic&logoColor=ff0000" alt="YouTube Music" />
+</a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=CedrickGD&color=161b22&labelColor=0d1117&style=flat-square&label=Views" alt="Views" />
 
-<br />
-
-### Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CedrickGD/CedrickGD/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CedrickGD/CedrickGD/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/CedrickGD/CedrickGD/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://discord.com">
-    <img src="https://img.shields.io/badge/Discord-itssomeguy.-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=161b22" alt="Discord" />
-  </a>
-  &nbsp;
-  <a href="https://music.youtube.com/playlist?list=PLpDkO449oihfIDD5iwS8s70vrtV-gR7M9&si=2RP_dLBrkNLo_CZi">
-    <img src="https://img.shields.io/badge/Playlist-YouTube%20Music-cc0000?style=flat-square&logo=youtubemusic&logoColor=white&labelColor=161b22" alt="YouTube Music" />
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=CedrickGD&color=30363d&style=flat-square&label=Views" alt="Profile views" />
 </div>
