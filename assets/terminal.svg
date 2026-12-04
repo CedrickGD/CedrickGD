@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="222" viewBox="0 0 480 222" role="img" aria-label="cedrick terminal">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="222" viewBox="0 0 680 222" role="img" aria-label="cedrick terminal">
   <defs>
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 13px; }
-      .bar { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #6c7086; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 13.5px; }
+      .bar { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; fill: #6c7086; }
       .user { fill: #a6e3a1; font-weight: 700; }
       .path { fill: #89b4fa; font-weight: 700; }
       .sym { fill: #cba6f7; font-weight: 700; }
@@ -16,36 +16,35 @@
     </style>
   </defs>
 
-  <!-- Compact Catppuccin Mocha terminal -->
-  <rect x="0.5" y="0.5" width="479" height="221" rx="10" fill="#11111b" stroke="#313244"/>
-  <path d="M1,10 Q1,1 10,1 L470,1 Q479,1 479,10 L479,34 L1,34 Z" fill="#181825"/>
-  <line x1="1" y1="34" x2="479" y2="34" stroke="#313244"/>
+  <rect x="0.5" y="0.5" width="679" height="221" rx="10" fill="#11111b" stroke="#313244"/>
+  <path d="M1,10 Q1,1 10,1 L670,1 Q679,1 679,10 L679,34 L1,34 Z" fill="#181825"/>
+  <line x1="1" y1="34" x2="679" y2="34" stroke="#313244"/>
 
   <circle cx="18" cy="17.5" r="5" fill="#f38ba8"/>
   <circle cx="34" cy="17.5" r="5" fill="#f9e2af"/>
   <circle cx="50" cy="17.5" r="5" fill="#a6e3a1"/>
-  <text x="240" y="21" text-anchor="middle" class="bar">cedrick@de — zsh</text>
+  <text x="340" y="21" text-anchor="middle" class="bar">cedrick@de — zsh</text>
 
   <g class="mono">
-    <text x="20" y="64">
+    <text x="22" y="64">
       <tspan class="user">cedrick</tspan><tspan class="dim">@</tspan><tspan class="path">de</tspan> <tspan class="sym">~$</tspan> <tspan class="cmd">whoami</tspan>
     </text>
 
-    <text x="20" y="96" class="key">name</text>
-    <text x="96" y="96" class="val">Cedrick <tspan class="dim">· 20 · Germany</tspan></text>
+    <text x="22" y="96" class="key">name</text>
+    <text x="104" y="96" class="val">Cedrick <tspan class="dim">· 20 · Germany</tspan></text>
 
-    <text x="20" y="120" class="key">work</text>
-    <text x="96" y="120" class="val">Telekom Apprentice</text>
+    <text x="22" y="120" class="key">work</text>
+    <text x="104" y="120" class="val">Telekom Apprentice</text>
 
-    <text x="20" y="144" class="key">stack</text>
-    <text x="96" y="144" class="val">C++ <tspan class="dim">·</tspan> C# <tspan class="dim">·</tspan> TS <tspan class="dim">·</tspan> Kotlin <tspan class="dim">·</tspan> Rust <tspan class="dim">·</tspan> Python</text>
+    <text x="22" y="144" class="key">stack</text>
+    <text x="104" y="144" class="val">C++ <tspan class="dim">·</tspan> C# <tspan class="dim">·</tspan> TypeScript <tspan class="dim">·</tspan> Kotlin <tspan class="dim">·</tspan> Rust <tspan class="dim">·</tspan> Python</text>
 
-    <text x="20" y="168" class="key">discord</text>
-    <text x="96" y="168" class="teal">itssomeguy.</text>
+    <text x="22" y="168" class="key">discord</text>
+    <text x="104" y="168" class="teal">itssomeguy.</text>
 
-    <text x="20" y="198">
+    <text x="22" y="198">
       <tspan class="user">cedrick</tspan><tspan class="dim">@</tspan><tspan class="path">de</tspan> <tspan class="sym">~$</tspan>
     </text>
-    <rect x="128" y="186" width="8" height="15" rx="1.5" fill="#a6e3a1" class="cursor"/>
+    <rect x="134" y="186" width="8.5" height="15" rx="1.5" fill="#a6e3a1" class="cursor"/>
   </g>
 </svg>
