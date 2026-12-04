@@ -1,127 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="316" viewBox="0 0 840 316" role="img" aria-label="Cedrick Windows Terminal">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" role="img" aria-label="Windows PowerShell - cedri@MSI-CG">
   <defs>
-    <linearGradient id="win11-logo" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#60cdff"/>
-      <stop offset="100%" stop-color="#0078d4"/>
-    </linearGradient>
-    <linearGradient id="ps-icon" x1="0%" y1="0%" x2="100%" y2="100%">
+    <radialGradient id="subtle-sheen" cx="38%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#3a1c24" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#171717" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ps-ic" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#4cc2ff"/>
-      <stop offset="100%" stop-color="#015cda"/>
-    </linearGradient>
-    <linearGradient id="term-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#0f141d"/>
+      <stop offset="100%" stop-color="#005fb8"/>
     </linearGradient>
     <style>
-      .mono { font-family: "Cascadia Code", "JetBrains Mono", Consolas, ui-monospace, monospace; font-size: 13px; }
-      .ui { font-family: "Segoe UI Variable", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; }
-      .ps-p { fill: #60cdff; font-weight: 700; }
-      .ps-path { fill: #e6edf3; font-weight: 600; }
-      .ps-cmd { fill: #a5d6ff; }
-      .hdr { fill: #60cdff; font-weight: 700; }
-      .at { fill: #8b949e; font-weight: 400; }
-      .sep { fill: #30363d; }
-      .k { fill: #60cdff; font-weight: 700; }
-      .v { fill: #e6edf3; }
-      .dim { fill: #8b949e; }
-      .teal { fill: #56d364; }
+      .mono { font-family: "Cascadia Mono", "Cascadia Code", Consolas, ui-monospace, monospace; font-size: 13px; }
+      .ascii { font-family: "Cascadia Mono", Consolas, ui-monospace, monospace; font-size: 11px; fill: #b8b8b8; }
+      .ui { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 11.5px; fill: #e0e0e0; }
+      .banner { fill: #cccccc; font-size: 12.5px; }
+      .pink { fill: #d080c8; font-weight: 700; }
+      .cyan { fill: #56d0d0; font-weight: 700; }
+      .at { fill: #a0a0a0; }
+      .val { fill: #d8d8d8; }
+      .dim { fill: #8a8a8a; }
+      .grn { fill: #3ec974; }
+      .ylw { fill: #e0c44c; }
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      .cursor { animation: blink 1.05s steps(1) infinite; }
+      .bar-cursor { animation: blink 1.05s steps(1) infinite; }
     </style>
   </defs>
 
-  <!-- Outer Windows 11 Terminal Frame -->
-  <rect x="0.5" y="0.5" width="839" height="315" rx="10" fill="url(#term-bg)" stroke="#30363d"/>
+  <!-- Charcoal Acrylic Terminal Frame -->
+  <rect x="0.5" y="0.5" width="839" height="359" rx="8" fill="#171717" stroke="#2c2c2c"/>
+  <rect x="1" y="1" width="838" height="358" rx="7.5" fill="url(#subtle-sheen)"/>
 
-  <!-- Mica Title Bar -->
-  <path d="M1,10 Q1,1 10,1 L830,1 Q839,1 839,10 L839,40 L1,40 Z" fill="#1c1f26"/>
-  <line x1="1" y1="40" x2="839" y2="40" stroke="#262b36"/>
+  <!-- Top Title Bar (#111111) -->
+  <path d="M1,8 Q1,1 8,1 L832,1 Q839,1 839,8 L839,34 L1,34 Z" fill="#111111"/>
 
-  <!-- Active Tab (PowerShell) -->
-  <path d="M8,40 L8,13 Q8,7 14,7 L202,7 Q208,7 208,13 L208,40 Z" fill="#0d1117"/>
-  <path d="M8,40 L8,13 Q8,7 14,7 L202,7 Q208,7 208,13 L208,40" fill="none" stroke="#2d333f"/>
-  <!-- Mask bottom seam of active tab -->
-  <line x1="9" y1="40" x2="207" y2="40" stroke="#0d1117" stroke-width="2"/>
-
-  <!-- PowerShell Blue Icon -->
-  <rect x="20" y="16" width="16" height="14" rx="2.5" fill="url(#ps-icon)"/>
-  <path d="M24,20 L27.5,23 L24,26" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="29" y1="26" x2="32.5" y2="26" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
-
-  <text x="44" y="27" class="ui" fill="#e6edf3" font-weight="500">PowerShell</text>
-  <!-- Tab close x -->
-  <g stroke="#8b949e" stroke-width="1.2" stroke-linecap="round">
-    <line x1="188" y1="20" x2="194" y2="26"/>
-    <line x1="194" y1="20" x2="188" y2="26"/>
+  <!-- Active Tab: Windows PowerShell (#1e1e1e) -->
+  <path d="M6,34 L6,9 Q6,4 11,4 L182,4 Q187,4 187,9 L187,34 Z" fill="#1e1e1e"/>
+  <rect x="16" y="13" width="14" height="12" rx="2" fill="url(#ps-ic)"/>
+  <path d="M19.5,16.5 L22.5,19 L19.5,21.5" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="24" y1="21.5" x2="27" y2="21.5" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="38" y="23" class="ui">Windows PowerShell</text>
+  <g stroke="#9a9a9a" stroke-width="1.1" stroke-linecap="round">
+    <line x1="169" y1="16" x2="175" y2="22"/>
+    <line x1="175" y1="16" x2="169" y2="22"/>
   </g>
 
-  <!-- New Tab + & Dropdown Chevron -->
-  <g stroke="#8b949e" stroke-width="1.3" stroke-linecap="round" fill="none">
-    <line x1="224" y1="19" x2="224" y2="29"/>
-    <line x1="219" y1="24" x2="229" y2="24"/>
-    <line x1="241" y1="18" x2="241" y2="30" stroke="#30363d" stroke-width="1"/>
-    <polyline points="251,22 255,26 259,22"/>
+  <!-- + | v controls -->
+  <rect x="193" y="8" width="44" height="20" rx="4" fill="#1b1b1b"/>
+  <g stroke="#a0a0a0" stroke-width="1.2" stroke-linecap="round" fill="none">
+    <line x1="205" y1="14" x2="205" y2="22"/>
+    <line x1="201" y1="18" x2="209" y2="18"/>
+    <line x1="217" y1="12" x2="217" y2="24" stroke="#2c2c2c" stroke-width="1"/>
+    <polyline points="224,16 227.5,20 231,16"/>
   </g>
 
-  <!-- Windows 11 Caption Controls -->
-  <g stroke="#9ca3af" stroke-width="1.2" fill="none" stroke-linecap="round">
-    <line x1="742" y1="20" x2="752" y2="20"/>
-    <rect x="776" y="15" width="9" height="9" rx="1"/>
-    <line x1="811" y1="15" x2="820" y2="24"/>
-    <line x1="820" y1="15" x2="811" y2="24"/>
+  <!-- Windows Caption Controls -->
+  <g stroke="#b0b0b0" stroke-width="1.1" fill="none">
+    <line x1="746" y1="17" x2="755" y2="17"/>
+    <rect x="781" y="12.5" width="8.5" height="8.5"/>
+    <line x1="815" y1="12.5" x2="823.5" y2="21"/>
+    <line x1="823.5" y1="12.5" x2="815" y2="21"/>
   </g>
 
-  <!-- Command Line -->
+  <!-- PowerShell Banner -->
+  <g class="mono banner">
+    <text x="14" y="58">Windows PowerShell 5.1</text>
+    <text x="14" y="76">Copyright (C) Microsoft Corporation. Alle Rechte vorbehalten.</text>
+  </g>
+
+  <!-- Left: Clean Minimalist ASCII Emblem -->
+  <g class="ascii" xml:space="preserve">
+    <text x="42" y="126" fill="#56d0d0">   ▄████▄    ▄████ </text>
+    <text x="42" y="141" fill="#6ac4d8">  ██▀  ▀██  ██▀  ▀█</text>
+    <text x="42" y="156" fill="#82b4dc">  ██        ██     </text>
+    <text x="42" y="171" fill="#9ca2dc">  ██        ██  ███</text>
+    <text x="42" y="186" fill="#b492d6">  ██▄  ▄██  ██▄  ██</text>
+    <text x="42" y="201" fill="#d080c8">   ▀████▀    ▀████▀</text>
+    <text x="42" y="226" fill="#666666">  ─────────────────</text>
+    <text x="42" y="244" fill="#8a8a8a">   cedrick · 20 · de</text>
+  </g>
+
+  <!-- Right: Authentic Fastfetch Block -->
   <g class="mono">
-    <text x="24" y="72">
-      <tspan class="ps-p">PS</tspan> <tspan class="ps-path">C:\Users\Cedrick&gt;</tspan> <tspan class="ps-cmd">fastfetch</tspan>
-    </text>
-  </g>
+    <text x="316" y="124"><tspan class="pink">cedri</tspan><tspan class="at">@</tspan><tspan class="cyan">MSI-CG</tspan></text>
 
-  <!-- Left Column: Authentic Windows 11 4-Pane Fastfetch Logo -->
-  <g transform="translate(36, 98)">
-    <rect x="0" y="0" width="60" height="60" rx="4" fill="url(#win11-logo)"/>
-    <rect x="68" y="0" width="60" height="60" rx="4" fill="url(#win11-logo)" opacity="0.92"/>
-    <rect x="0" y="68" width="60" height="60" rx="4" fill="url(#win11-logo)" opacity="0.86"/>
-    <rect x="68" y="68" width="60" height="60" rx="4" fill="url(#win11-logo)" opacity="0.78"/>
-  </g>
+    <!-- OS -->
+    <g transform="translate(316, 144)">
+      <rect x="0" y="0" width="4.5" height="4.5" fill="#56d0d0"/>
+      <rect x="5.5" y="0" width="4.5" height="4.5" fill="#56d0d0"/>
+      <rect x="0" y="5.5" width="4.5" height="4.5" fill="#56d0d0"/>
+      <rect x="5.5" y="5.5" width="4.5" height="4.5" fill="#56d0d0"/>
+    </g>
+    <text x="336" y="153" class="val">Windows 11 Pro <tspan class="dim">(26H2)</tspan> x86_64</text>
 
-  <!-- Right Column: Fastfetch System/Profile Info -->
-  <g class="mono">
-    <text x="204" y="109"><tspan class="hdr">cedrick</tspan><tspan class="at">@</tspan><tspan class="hdr">germany</tspan></text>
-    <text x="204" y="125" class="sep">─────────────────────────────────────────────</text>
+    <!-- User / Location -->
+    <circle cx="321" cy="172" r="4.5" fill="none" stroke="#d080c8" stroke-width="1.4"/>
+    <text x="336" y="176" class="val">Cedrick <tspan class="dim">(20, Germany)</tspan></text>
 
-    <text x="204" y="147" class="k">OS</text>
-    <text x="292" y="147" class="v">Windows 11 <tspan class="dim">x86_64</tspan></text>
+    <!-- Role -->
+    <rect x="316.5" y="190.5" width="9" height="9" rx="1.5" fill="none" stroke="#d8a25e" stroke-width="1.4"/>
+    <text x="336" y="199" class="val">Telekom Apprentice</text>
 
-    <text x="204" y="169" class="k">User</text>
-    <text x="292" y="169" class="v">Cedrick <tspan class="dim">· 20 · Germany</tspan></text>
+    <!-- Stack -->
+    <path d="M317,218 L320,215 L317,212 M321,218 L325,218" fill="none" stroke="#3ec974" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="336" y="222" class="val">C++ · C# · TypeScript · Kotlin · Rust · Python</text>
 
-    <text x="204" y="191" class="k">Role</text>
-    <text x="292" y="191" class="v">Telekom Apprentice</text>
+    <!-- Discord -->
+    <rect x="316.5" y="236.5" width="9" height="9" rx="2" fill="none" stroke="#56d0d0" stroke-width="1.4"/>
+    <text x="336" y="245" class="val">itssomeguy. <tspan class="grn">(Discord)</tspan></text>
 
-    <text x="204" y="213" class="k">Stack</text>
-    <text x="292" y="213" class="v">C++ · C# / .NET · TypeScript · Kotlin · Rust · Python</text>
-
-    <text x="204" y="235" class="k">Discord</text>
-    <text x="292" y="235" class="teal">itssomeguy.</text>
-
-    <!-- Classic Fastfetch Terminal Color Swatches -->
-    <g transform="translate(204, 249)">
-      <rect x="0"   y="0" width="22" height="10" rx="2" fill="#21262d"/>
-      <rect x="26"  y="0" width="22" height="10" rx="2" fill="#f85149"/>
-      <rect x="52"  y="0" width="22" height="10" rx="2" fill="#3fb950"/>
-      <rect x="78"  y="0" width="22" height="10" rx="2" fill="#d29922"/>
-      <rect x="104" y="0" width="22" height="10" rx="2" fill="#58a6ff"/>
-      <rect x="130" y="0" width="22" height="10" rx="2" fill="#bc8cff"/>
-      <rect x="156" y="0" width="22" height="10" rx="2" fill="#39c5cf"/>
-      <rect x="182" y="0" width="22" height="10" rx="2" fill="#e6edf3"/>
+    <!-- 8 Round Color Dots (Exact match to user's terminal) -->
+    <g transform="translate(321, 276)">
+      <circle cx="0"   cy="0" r="4.2" fill="#5a5a5a"/>
+      <circle cx="17"  cy="0" r="4.2" fill="#e6e6e6"/>
+      <circle cx="34"  cy="0" r="4.2" fill="#46c8d8"/>
+      <circle cx="51"  cy="0" r="4.2" fill="#c060d0"/>
+      <circle cx="68"  cy="0" r="4.2" fill="#4285f4"/>
+      <circle cx="85"  cy="0" r="4.2" fill="#e5c845"/>
+      <circle cx="102" cy="0" r="4.2" fill="#3ec974"/>
+      <circle cx="119" cy="0" r="4.2" fill="#e04848"/>
     </g>
 
-    <!-- Active Prompt -->
-    <text x="24" y="294">
-      <tspan class="ps-p">PS</tspan> <tspan class="ps-path">C:\Users\Cedrick&gt;</tspan>
-    </text>
-    <rect x="188" y="281" width="8" height="16" rx="1" fill="#60cdff" class="cursor"/>
+    <!-- Bottom Prompt with Thin Vertical Blinking Cursor -->
+    <text x="14" y="336" class="val">PS C:\Users\cedri&gt;</text>
+    <rect x="166" y="323" width="1.5" height="17" fill="#cccccc" class="bar-cursor"/>
   </g>
 </svg>
