@@ -23,7 +23,7 @@
   <line x1="472" y1="24" x2="472" y2="124" stroke="#21262d"/>
 
   <!-- Right: Live Stats -->
-  <text x="496" y="48" class="num">261</text>
+  <text x="496" y="48" class="num">268</text>
   <text x="496" y="65" class="lbl">Merged PRs</text>
 
   <text x="620" y="48" class="num">26</text>
@@ -36,5 +36,5 @@
     <rect x="0" y="0" width="320" height="5" fill="#161b22"/>
     <rect x="0.0" y="0" width="114.3" height="5" fill="#3178c6"/><rect x="114.3" y="0" width="68.6" height="5" fill="#3572a5"/><rect x="182.9" y="0" width="45.7" height="5" fill="#012456"/><rect x="228.6" y="0" width="45.7" height="5" fill="#a97bff"/><rect x="274.3" y="0" width="45.7" height="5" fill="#178600"/>
   </g>
-  <text x="496" y="116" class="langs">TypeScript 36%  ·  Python 21%  ·  PowerShell 14%  ·  Kotlin 14%</text>
+  <text x="496" y="116" class="langs">TypeScript 36%  ·  Python 21%  ·  PowerShell 14%</text>
 </svg>

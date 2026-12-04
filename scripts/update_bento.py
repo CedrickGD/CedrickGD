@@ -60,7 +60,7 @@ def main():
         bar_rects.append(f'<rect x="{bar_x:.1f}" y="0" width="{w:.1f}" height="5" fill="{color}"/>')
         bar_x += w
 
-    lang_summary = "  ·  ".join(f"{l} {round((c/total_lang)*100)}%" for l, c in top_langs[:4])
+    lang_summary = "  ·  ".join(f"{l} {round((c/total_lang)*100)}%" for l, c in top_langs[:3])
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-label="Cedrick">
   <defs>
