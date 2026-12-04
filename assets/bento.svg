@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="212" viewBox="0 0 840 212" role="img" aria-label="Cedrick GitHub Bento Dashboard">
+  <defs>
+    <linearGradient id="pulseFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="244" height="8" rx="4"/>
+    </clipPath>
+    <style>
+      .card { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+      .tile { fill: #161b22; stroke: #262c36; stroke-width: 1; }
+      .hdr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.7px; fill: #7dd3fc; }
+      .hdr-v { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.7px; fill: #a78bfa; }
+      .big { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 28px; font-weight: 800; fill: #f0f6fc; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #8b949e; }
+      .stat-k { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #8b949e; }
+      .stat-v { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 700; fill: #e6edf3; }
+      .leg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; fill: #e6edf3; }
+      .dim { fill: #8b949e; }
+      .stack-txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #e6edf3; }
+      @keyframes pulseGlow { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+      .pulse-line { animation: pulseGlow 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Activity Pulse + Top Languages (x=0..280) -->
+  <rect x="0.5" y="0.5" width="278" height="211" rx="12" class="card"/>
+  <text x="18" y="26" class="hdr">ACTIVITY &amp; LANGUAGES</text>
+  <g transform="translate(18, 38)">
+    <path d="M0,48 L24,42 L48,46 L72,30 L96,34 L120,20 L144,26 L168,14 L192,18 L216,8 L244,12 L244,58 L0,58 Z" fill="url(#pulseFill)"/>
+    <polyline points="0,48 24,42 48,46 72,30 96,34 120,20 144,26 168,14 192,18 216,8 244,12" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="pulse-line"/>
+    <circle cx="244" cy="12" r="3.5" fill="#38bdf8"/>
+  </g>
+  <g transform="translate(18, 114)" clip-path="url(#barClip)">
+    <rect x="0" y="0" width="244" height="8" fill="#1c2128"/>
+    <rect x="0.0" y="0" width="93.8" height="8" fill="#3178c6"/><rect x="93.8" y="0" width="37.5" height="8" fill="#012456"/><rect x="131.3" y="0" width="37.5" height="8" fill="#a97bff"/><rect x="168.8" y="0" width="37.5" height="8" fill="#178600"/><rect x="206.3" y="0" width="37.5" height="8" fill="#3572a5"/>
+  </g>
+  <circle cx="22" cy="144" r="3.5" fill="#3178c6"/><text x="31" y="148" class="leg">TypeScript <tspan class="dim">38%</tspan></text><circle cx="146" cy="144" r="3.5" fill="#012456"/><text x="155" y="148" class="leg">PowerShell <tspan class="dim">15%</tspan></text><circle cx="22" cy="163" r="3.5" fill="#a97bff"/><text x="31" y="167" class="leg">Kotlin <tspan class="dim">15%</tspan></text><circle cx="146" cy="163" r="3.5" fill="#178600"/><text x="155" y="167" class="leg">C# <tspan class="dim">15%</tspan></text><circle cx="22" cy="182" r="3.5" fill="#3572a5"/><text x="31" y="186" class="leg">Python <tspan class="dim">15%</tspan></text>
+
+  <!-- Card 2: Live GitHub Stats (x=292..548) -->
+  <rect x="292.5" y="0.5" width="255" height="211" rx="12" class="card"/>
+  <text x="310" y="26" class="hdr-v">GITHUB OVERVIEW</text>
+  <text x="310" y="70" class="big">211</text>
+  <text x="310" y="88" class="sub">Merged Pull Requests</text>
+  <line x1="310" y1="106" x2="530" y2="106" stroke="#21262d"/>
+  <text x="310" y="132" class="stat-k">Public Repositories</text>
+  <text x="530" y="132" text-anchor="end" class="stat-v">26</text>
+  <text x="310" y="160" class="stat-k">Stars Earned</text>
+  <text x="530" y="160" text-anchor="end" class="stat-v">10</text>
+  <text x="310" y="188" class="stat-k">Followers</text>
+  <text x="530" y="188" text-anchor="end" class="stat-v">6</text>
+
+  <!-- Card 3: Core Stack Bento Tiles (x=562..840) -->
+  <rect x="562.5" y="0.5" width="277" height="211" rx="12" class="card"/>
+  <text x="580" y="26" class="hdr">CORE STACK</text>
+
+  <rect x="580" y="42" width="116" height="44" rx="8" class="tile"/>
+  <circle cx="596" cy="64" r="4" fill="#3178c6"/>
+  <text x="608" y="68" class="stack-txt">TypeScript</text>
+
+  <rect x="706" y="42" width="116" height="44" rx="8" class="tile"/>
+  <circle cx="722" cy="64" r="4" fill="#178600"/>
+  <text x="734" y="68" class="stack-txt">C# / .NET</text>
+
+  <rect x="580" y="96" width="116" height="44" rx="8" class="tile"/>
+  <circle cx="596" cy="118" r="4" fill="#a97bff"/>
+  <text x="608" y="122" class="stack-txt">Kotlin</text>
+
+  <rect x="706" y="96" width="116" height="44" rx="8" class="tile"/>
+  <circle cx="722" cy="118" r="4" fill="#dea584"/>
+  <text x="734" y="122" class="stack-txt">Rust</text>
+
+  <rect x="580" y="150" width="116" height="44" rx="8" class="tile"/>
+  <circle cx="596" cy="172" r="4" fill="#3572a5"/>
+  <text x="608" y="176" class="stack-txt">Python</text>
+
+  <rect x="706" y="150" width="116" height="44" rx="8" class="tile"/>
+  <circle cx="722" cy="172" r="4" fill="#ff3e00"/>
+  <text x="734" y="176" class="stack-txt">Svelte</text>
+</svg>
